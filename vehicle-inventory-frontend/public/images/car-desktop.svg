@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="560" viewBox="0 0 1440 560">
+  <rect width="1440" height="560" fill="#e9f0ee"/>
+  <circle cx="1184" cy="118" r="76" fill="#d0dfd8"/>
+  <path d="M172 372c23-68 80-112 174-133l163-37 104-115c24-26 59-40 95-40h161c50 0 94 22 127 61l82 100 69 21c44 13 73 54 73 100v76H151l21-33Z" fill="#356556"/>
+  <path d="m521 208 95-104c18-20 43-31 71-31h150c36 0 67 15 90 42l74 93H521Z" fill="#bbd0c8"/>
+  <path d="M687 75v133m148-127 74 127" stroke="#799b8d" stroke-width="10"/>
+  <path d="M185 346h129m712 50h180" stroke="#e5ad76" stroke-width="15" stroke-linecap="round"/>
+  <circle cx="371" cy="399" r="67" fill="#202c29"/><circle cx="371" cy="399" r="30" fill="#c6d1cc"/>
+  <circle cx="943" cy="399" r="67" fill="#202c29"/><circle cx="943" cy="399" r="30" fill="#c6d1cc"/>
+  <text x="56" y="518" fill="#71857c" font-family="sans-serif" font-size="19" letter-spacing="4">VEHICLE INVENTORY</text>
+</svg>

@@ -1,0 +1,45 @@
+{
+  "info": {
+    "_postman_id": "62d5c730-2a83-4d6d-9897-87d7856c0a08",
+    "name": "Vehicle XML Processing API",
+    "description": "GraphQL requests for the Vehicle XML Processing Service.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "version": "1.0.0"
+  },
+  "item": [
+    {
+      "name": "Get first page",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"query\":\"{ makes(limit: 100, offset: 0) { makeId makeName vehicleTypes { typeId typeName } } }\"}"
+        },
+        "url": "http://localhost:4000/graphql"
+      }
+    },
+    {
+      "name": "Get make by ID (440)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"query\":\"{ make(makeId: \\\"440\\\") { makeId makeName vehicleTypes { typeId typeName } } }\"}"
+        },
+        "url": "http://localhost:4000/graphql"
+      }
+    }
+  ]
+}

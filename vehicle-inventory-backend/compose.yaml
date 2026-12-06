@@ -1,0 +1,22 @@
+services:
+  api:
+    build: .
+    ports:
+      - "${PORT:-4000}:4000"
+    environment:
+      NODE_ENV: ${NODE_ENV:-production}
+      PORT: 4000
+      LOG_LEVEL: ${LOG_LEVEL:-info}
+      DATABASE_PATH: /app/data/vehicles.db
+      NHTSA_ALL_MAKES_URL: ${NHTSA_ALL_MAKES_URL:-https://vpic.nhtsa.dot.gov/api/vehicles/getallmakes?format=XML}
+      NHTSA_VEHICLE_TYPES_URL_TEMPLATE: ${NHTSA_VEHICLE_TYPES_URL_TEMPLATE:-https://vpic.nhtsa.dot.gov/api/vehicles/GetVehicleTypesForMakeId/{makeId}?format=xml}
+      NHTSA_REQUEST_TIMEOUT_MS: ${NHTSA_REQUEST_TIMEOUT_MS:-15000}
+      NHTSA_CONCURRENCY: ${NHTSA_CONCURRENCY:-3}
+      NHTSA_RETRY_ATTEMPTS: ${NHTSA_RETRY_ATTEMPTS:-5}
+      NHTSA_RETRY_BASE_DELAY_MS: ${NHTSA_RETRY_BASE_DELAY_MS:-500}
+    volumes:
+      - vehicle-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  vehicle-data:

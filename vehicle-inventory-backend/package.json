@@ -1,0 +1,33 @@
+{
+  "name": "backend-service-xml-process",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NHTSA XML ingestion service with a typed GraphQL API",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/server.js",
+    "dev": "tsx watch src/server.ts",
+    "ingest": "tsx src/ingest.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.12.1",
+    "graphql": "^16.10.0",
+    "graphql-yoga": "^5.13.4",
+    "pino": "^9.6.0",
+    "sql.js": "^1.13.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "@types/sql.js": "^1.4.9",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
